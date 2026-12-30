@@ -11,8 +11,8 @@ I'm an engineering student focused on the intersection of system architecture, c
 
 <p align="center">
   <img src="./Cosmic_Animation.gif"
-       width="510"
-       height="480"
+       width="560"
+       height="560"
        alt="People place too much value on things they can't see">
 </p>
 
